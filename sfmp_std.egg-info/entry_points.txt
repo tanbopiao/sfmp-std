@@ -1,0 +1,2 @@
+[console_scripts]
+sfmp-std = sfmp_std:main

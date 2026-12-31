@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sfmp-std"
+version = "0.1.0"
+description = "联邦记忆池治理算子包：语义去重、冲突消解、记忆分层、联邦汇聚（纯标准库）"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Apache-2.0" }
+authors = [{ name = "元极恒一 / 火斗云智AIOS" }]
+keywords = ["federated-memory", "dedup", "conflict-resolution", "memory-pool", "operators"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.scripts]
+sfmp-std = "sfmp_std:main"
+
+[tool.setuptools]
+packages = ["sfmp_std"]

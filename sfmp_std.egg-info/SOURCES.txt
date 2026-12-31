@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+sfmp_std/__init__.py
+sfmp_std/__main__.py
+sfmp_std.egg-info/PKG-INFO
+sfmp_std.egg-info/SOURCES.txt
+sfmp_std.egg-info/dependency_links.txt
+sfmp_std.egg-info/entry_points.txt
+sfmp_std.egg-info/top_level.txt
+tests/test_sfmp.py
